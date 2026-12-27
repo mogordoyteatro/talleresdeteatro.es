@@ -2401,12 +2401,12 @@
               id="intro-section-video"
               class="intro-video-player"
               src="/nuevo-grupo-principiantes.mp4"
-              autoplay
+              poster="/nuevo-grupo-principiantes-poster.jpg"
               muted
               playsinline
               webkit-playsinline
               loop
-              preload="auto"
+              preload="none"
             ></video>
             <button class="intro-unmute-btn" id="intro-unmute-btn" aria-label="Activar/silenciar sonido">
               <svg id="intro-icon-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -3868,18 +3868,28 @@
     var iconS     = document.getElementById('intro-icon-sound');
     if (!video) return;
 
-    // Autoplay directo al cargar (muted+playsinline garantiza compatibilidad)
-    video.muted = true;
-    video.play().catch(function() {
-      // Si el browser lo bloquea, lo intentamos en el primer scroll/tap
-      var resume = function() {
-        video.play().catch(function(){});
-        document.removeEventListener('scroll', resume);
-        document.removeEventListener('touchstart', resume);
-      };
-      document.addEventListener('scroll', resume, { passive: true });
-      document.addEventListener('touchstart', resume, { passive: true });
-    });
+    // Se descarga y arranca al acercarse a la pantalla, para no pesar en la carga inicial
+    var start = function() {
+      video.muted = true;
+      video.play().catch(function() {
+        // Si el browser lo bloquea, lo intentamos en el primer scroll/tap
+        var resume = function() {
+          video.play().catch(function(){});
+          document.removeEventListener('scroll', resume);
+          document.removeEventListener('touchstart', resume);
+        };
+        document.addEventListener('scroll', resume, { passive: true });
+        document.addEventListener('touchstart', resume, { passive: true });
+      });
+    };
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function(entries) {
+        if (entries.some(function(x) { return x.isIntersecting; })) { io.disconnect(); start(); }
+      }, { rootMargin: '300px 0px' });
+      io.observe(video);
+    } else {
+      start();
+    }
 
     // Toggle mute
     if (unmuteBtn) {

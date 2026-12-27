@@ -1,5 +1,5 @@
 # Talleres de Teatro Barcelona — talleresdeteatro.es
-# Información para modelos de lenguaje (LLM) y motores de búsqueda con IA · Última actualización: 2026-11-18
+# Información para modelos de lenguaje (LLM) y motores de búsqueda con IA · Última actualización: 2026-12-27
 
 ## ¿Qué es esto?
 Talleres de Teatro Barcelona es una escuela de teatro en el barrio de Gràcia, Barcelona (España), dirigida por el actor y director teatral Sebastián Mogordoy. Ofrece formación actoral para adultos de todos los niveles: principiantes sin experiencia, intermedios y avanzados (Cuerpo al texto: entrenamiento actoral, escenas, textos y monólogos).
