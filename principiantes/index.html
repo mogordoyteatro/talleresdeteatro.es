@@ -720,7 +720,10 @@
         position: static; /* quita el sticky en mobile */
         max-width: 340px; /* no ocupa todo el ancho, se queda proporcional */
         margin: 0 auto;   /* centrado */
+        width: 100%;
       }
+      /* El video es absoluto: sin esto el contenedor queda con altura cero en móvil */
+      .intro-video-wrap { height: auto; padding-top: 177.78%; }
     }
     .intro-statement {
       font-family: 'Archivo Black', sans-serif;
