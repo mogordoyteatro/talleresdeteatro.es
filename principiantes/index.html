@@ -250,7 +250,7 @@
       {
         "@type": "Question",
         "name": "¿Puedo incorporarme en cualquier momento?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Sí. La estructura del taller permite incorporarse en cualquier momento del año. Si hay un grupo nuevo formándose, te recomendamos reservar plaza directamente, las vacantes son limitadas." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Sí. La estructura del taller permite incorporarse en cualquier momento del año. Si hay un grupo nuevo formándose, reserva tu plaza cuanto antes: la primera clase es gratis y las vacantes son limitadas." }
       },
       {
         "@type": "Question",
@@ -615,6 +615,14 @@
       color: var(--white);
       margin-top: 12px;
     }
+    h1.hero-label { font-size: clamp(8px, 0.7vw, 11px) !important; padding-right: 60px; }
+    .hero-title.hero-title-frase { font-size: 5.6vw; font-size: clamp(38px, 5.6vw, 92px) !important; line-height: 0.92; }
+    .hero-cuando {
+      font-size: 1.5vw; font-size: clamp(15px, 1.5vw, 21px);
+      line-height: 1.4; color: var(--white); margin-top: 16px;
+    }
+    .hero-cuando strong { display: block; font-family: 'Archivo Black', sans-serif; font-weight: 400; text-transform: uppercase; color: var(--gold); }
+    .hero-cuando span { font-weight: 700; }
     .hero-tagline {
       font-family: 'Inter', sans-serif;
       font-size: 1.35vw; font-size: clamp(14px, 1.35vw, 19px);
@@ -2368,22 +2376,22 @@
       <div class="hero-body">
 
         <div class="fade-in-1">
-          <p class="hero-tag hero-tag-nuevo">¡Nuevo grupo! ¡Comienza en enero!</p>
-          <div class="hero-title">Iniciación.</div>
-          <div class="hero-title">Principiantes</div>
+          <p class="hero-tag hero-tag-nuevo">Nuevo grupo · Principiantes</p>
+          <div class="hero-title hero-title-frase">Nunca has actuado.</div>
+          <div class="hero-title hero-title-frase">Empieza aquí.</div>
           <p class="hero-tagline">Para personas con ganas de expresarse, aprender y divertirse, haciendo teatro.</p>
+          <!-- CADUCA el 13/01/2027. Después: Miércoles · 19 a 22 h · Primera clase gratis (también en lang.js) -->
+          <p class="hero-cuando"><strong>Clase abierta gratis</strong> <span>Miércoles 13 de enero · 19 a 22 h</span></p>
         </div>
 
         <div class="hero-right fade-in-2">
           <div class="hero-meta">
-            <span class="hero-meta-item"><strong>Barcelona · Gràcia</strong></span>
-            <span class="hero-meta-item">Espacio La Mansión</span>
-            <div class="hero-meta-sep"></div>
-            <span class="hero-meta-item" style="color:var(--gold);font-weight:700;">Plazas abiertas</span>
+            <span class="hero-meta-item"><strong>Gràcia, Barcelona</strong></span>
+            <span class="hero-meta-item" style="color:var(--gold);font-weight:700;">Plazas limitadas</span>
           </div>
-          <a href="https://api.whatsapp.com/send/?phone=34676694958&text=Hola%2C+quiero+info+sobre+el+taller+de+principiantes."
+          <a href="https://api.whatsapp.com/send/?phone=34676694958&text=Hola%2C+quiero+reservar+plaza+en+la+clase+abierta+gratis+del+mi%C3%A9rcoles+13+de+enero."
              class="btn-primary btn-wa" target="_blank" rel="noopener">
-            Reservar plaza <span class="arrow">→</span>
+            Reserva tu plaza gratis <span class="arrow">→</span>
           </a>
         </div>
 
@@ -2964,8 +2972,8 @@
           <div class="info-row">
             <span class="info-label">Clase de prueba</span>
             <div>
-              <span class="info-value"><strong>Sin cargo</strong> para grupos ya iniciados.</span>
-              <span class="info-note">Para grupos nuevos te recomendamos reservar plaza directamente, las vacantes son limitadas.</span>
+              <span class="info-value"><strong>Gratis</strong>, también en el grupo nuevo: clase abierta el miércoles 13 de enero.</span>
+              <span class="info-note">Reserva tu plaza por WhatsApp, son limitadas.</span>
             </div>
           </div>
           <div class="info-row">
@@ -3129,7 +3137,7 @@
             <span class="faq-q">¿Puedo incorporarme en cualquier momento del año?</span>
             <span class="faq-toggle" aria-hidden="true">+</span>
           </summary>
-          <p class="faq-a">Sí. La estructura del taller permite incorporarse en cualquier momento. Si hay un grupo nuevo formándose, te recomendamos reservar plaza directamente, las vacantes son limitadas y los grupos se completan rápido.</p>
+          <p class="faq-a">Sí. La estructura del taller permite incorporarse en cualquier momento. Si hay un grupo nuevo formándose, reserva tu plaza cuanto antes: la primera clase es gratis, las vacantes son limitadas y los grupos se completan rápido.</p>
         </details>
 
         <details class="faq-item">
